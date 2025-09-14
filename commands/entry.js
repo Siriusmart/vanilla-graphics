@@ -19,9 +19,8 @@ let { setupTemplates } = require("../lib/install.js");
     ) {
         console.log("Pulling required templates");
         await install(projectPath);
+        await setupTemplates(projectPath);
     }
-
-		await setupTemplates(projectPath);
 
     switch (args[0]) {
         case undefined:
